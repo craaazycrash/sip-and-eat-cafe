@@ -1,0 +1,269 @@
+/* *{
+  font-family: "Poppins", sans-serif;
+} */
+
+.category{
+  margin: 5rem 0rem 0rem 0rem;
+  background-color: rgba(200, 160, 140, 0.35);
+}
+
+.category h1{
+  padding: 2rem 0rem 0rem 5rem;
+}
+
+.herobuttons button {
+  color: #ffd9a0;
+  background: #221101;
+  padding: 12px 30px;
+  border: 2px solid #ffd9a0;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.herobuttons{
+  gap: 10rem;
+  margin-top: 2rem;
+}
+
+.herobuttons button:hover {
+  background: #3a1b04;
+  color: #fff2dd;
+  border-color: #fff2dd;
+  transform: translateY(-4px);
+}
+
+.navbar {
+  transition: background-color 0.4s ease;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: 1px;
+  color: #fff !important;
+}
+
+.nav-link {
+  font-weight: 700;
+  color: #fff !important;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #d4a373 !important; /* Coffee gold shade */
+  transform: scale(1.08);
+}
+
+/* Active page highlight */
+.nav-link.active {
+  color: #ffcc70 !important;
+  border-bottom: 2px solid #ffcc70;
+}
+
+/* Cart icon styling */
+.nav-link svg {
+  font-size: 26px;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: bold;
+  padding: 3px 6px;
+}
+
+/* For hero mode (transparent background) */
+.navbar.bg-transparent .navbar-brand,
+.navbar.bg-transparent .nav-link {
+  color: #221101 !important;  /* gold-yellow text */
+}
+
+/* For scrolled/solid black mode */
+.navbar.navbar-dark .navbar-brand,
+.navbar.navbar-dark .nav-link {
+  color: #FFFFFF !important;  /* white text on black */
+}
+
+.cover{
+  background-image: url('https://wallpapercat.com/w/full/4/7/1/584429-1920x1080-desktop-full-hd-restaurant-wallpaper.jpg'); 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
+  height: 600px;
+}
+.covertwo{
+  background-image: url('https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg?cs=srgb&dl=pexels-viktoria-alipatova-1083711-2074130.jpg&fm=jpg'); 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
+  height: 500px;
+}
+.content{
+    background-color: #FFF0E8;
+}
+.content p{
+    margin: 0px 100px 50px 100px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: justify;
+}
+.para{
+    margin: 50px 0px 50px 0px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.content h3{
+    margin: 50px 100px 50px 100px;
+    font-size: 30px;
+    font-weight: 900;
+}
+.coverd{
+    background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://img.freepik.com/free-vector/yellow-diagonal-geometric-striped-background-with-halftone-detailed_1409-1451.jpg?semt=ais_hybrid&w=740&q=80');
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-color: #E6D5B8; */
+    height: 500px;
+    padding-left: 100px;
+    padding-top: 100px;
+}
+.coverd img{
+    width: 50vw;
+    height: 100vh;  
+}
+
+.offer{
+  background-color: #FFF0E8;
+  height: 500px;
+  padding: 0px 200px 0px 200px;
+  gap: 200px;
+}
+
+.offer h3 {
+  white-space: nowrap;
+}
+
+.offer p{
+  white-space: nowrap;
+}
+
+.offer .left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+}
+
+.coverd h1{
+    font-size: 50px;
+    font-weight: 800;
+}
+.logo img{
+    width: 3vw;
+}
+
+.containers{
+  background-color: #FFF0E8;
+}
+
+.container img{
+    width: 10vw;
+    height: 18vh;
+    border-radius: 3px;
+}
+.card{
+    background-color:  #FFF6F2;
+    border-color: #F2E1DD;
+    width: 23vw;
+    height: 55vh;
+}
+.cart-card{
+    width: 40vw;
+    height: 35vh;
+}
+
+.custom-gaps{
+    gap: 6rem;
+}
+.card-body img{
+    width: 15vw;
+    height: 30vh;
+}
+
+.custom-gapss{
+    gap: 25rem;
+}
+
+.total{
+  position: fixed;
+  top: 100px;
+  right: 20px;
+}
+
+.priceandbutton button{
+    background-color: #FF8A65;
+    color: #3B2F2A;
+}
+.priceandbutton button:hover{
+    background-color: #FF7043;
+}
+
+.logoname img{
+    width: 4vw;
+    height: 8vh;
+}
+
+.line{
+  border-bottom: solid white 1px;
+}
+
+.footer{
+  background-color: black;
+}
+
+.footer .font{
+  color: yellow;
+}
+.customgaps{
+  gap: 15rem;
+}
+
+.cafe-dropdown {
+  background: #3B2F2A;
+  border-radius: 16px;
+  padding: 20px 0;
+}
+
+.cafe-dropdown .dropdown-item {
+  color: #F5E6D3;
+  font-weight: 500;
+}
+
+.cafe-dropdown .dropdown-item:hover {
+  background: #5A443C;
+  color: #F5E6D3;
+}
+
+.dropping{
+  background: #3B2F2A;
+  color: #F5E6D3;
+}
+
+.dropdown{
+  z-index: 10;
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  margin: 5rem 0rem 0rem 1rem;
+}
+
+.spline-watermark{
+  display: block;
+}

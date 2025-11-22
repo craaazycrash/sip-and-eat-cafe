@@ -1,0 +1,31 @@
+.slider {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+  background: #221101;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(200px * 20);
+  animation: scroll 25s linear infinite;
+}
+
+.slide-track a {
+  display: inline-block;
+}
+
+.slide-img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  margin-right: 20px;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
