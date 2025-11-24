@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { HiOutlineShoppingCart } from "react-icons/hi";
+import { GiCoffeeCup } from "react-icons/gi";
 
 export const Navbar = ({ count }) => {
   const [navbarBg, setNavbarBg] = useState(false);
@@ -27,13 +28,9 @@ export const Navbar = ({ count }) => {
         <div className="container-fluid d-flex align-items-center justify-content-between">
 
           {/* LEFT - Logo */}
-          <div className="d-flex align-items-center">
-            <Link to="/">
-              <img
-                src="https://png.pngtree.com/png-vector/20230629/ourmid/pngtree-coffee-cafe-logo-vector-png-image_7340836.png"
-                alt="logo"
-                height="45"
-              />
+          <div className="d-flex align-item-center justify-content-center">
+            <Link to="/" className="navbar-brand ms-2">
+              <GiCoffeeCup />
             </Link>
             <Link to="/" className="navbar-brand ms-2">
               Sip & Bite

@@ -8,13 +8,17 @@ import { ImWhatsapp } from "react-icons/im";
 import { BsDoorOpen } from "react-icons/bs";
 import { HiOutlineLocationMarker } from "react-icons/hi";
 import { BiPhoneCall } from "react-icons/bi";
+import { GiCoffeeCup } from "react-icons/gi";
+
 
 export const Contact = () => {
   return (
     <div className='footer d-fex flex-column gap-4 align-items-center justify-content-center mt-5'>
         <div className="logo d-flex flex-column gap-1 justify-content-center align-items-center">
             <div className="logoname d-flex gap-1 justify-content-center align-items-center mt-5">
-                <img src="https://png.pngtree.com/png-vector/20230629/ourmid/pngtree-coffee-cafe-logo-vector-png-image_7340836.png" alt="" />
+                <div className="cofflogo">
+                    <GiCoffeeCup/>
+                </div>
                 <h2 className = 'font'>Sip & Bite</h2>
             </div>
             <div>

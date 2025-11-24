@@ -593,7 +593,7 @@ export const Product = ({cart,setCart}) => {
         {
             id:74,
             image: 'https://rosepng.com/wp-content/uploads/2024/10/s11728_ice_cream_cup_isolated_on_white_background_3f7c4f40-44c8-47dc-9aec-429a13d0b5f5_2-photoroom.png',
-            product:'Rich Strawberry icecream cup',
+            product:'Strawberry icecream cup',
             category:'Icecreams',
             count : 0,
             price:100
@@ -1013,8 +1013,8 @@ export const Product = ({cart,setCart}) => {
             </ul>
             </div>
 
-        <div className="container d-flex align-items-center justify-content-center mt-5">
-            <div className='row d-flex  align-items-center justify-content-center custom-gaps mt-5'>
+        <div className="pro d-flex align-items-center justify-content-center mt-5   ">
+            <div className='row d-flex  align-items-center justify-content-center gap-5 mt-5'>
                 {
                     productdetails.map((element,index) => 
                         <div key={index} className='col-lg-3 mb-3'>
@@ -1027,17 +1027,20 @@ export const Product = ({cart,setCart}) => {
                                         <h5 className="card-title">{element.product}</h5>
                                         <h6 className="card-title">{element.category}</h6>
                                         <div className="priceandbutton d-flex align-items-center gap-5">
+                                            <div className="onelinecart d-flex gap-5">
+
                                             <h4 className="card-text">₹{element.price}</h4>
                                         {
                                             element.count===0 ?(
-                                                <button className='btn ' onClick = {()=>add(index)}>Add to cart 🛒</button>
+                                                <button className='btn' onClick = {()=>add(index)}>Add to cart 🛒</button>
                                             ):(
-                                                <div>
+                                                <div className='pands'>
                                                     <a onClick={()=>sub(index)}><LuCircleMinus /></a>
                                                         <span> {element.count} </span>
                                                     <a onClick={()=>add(index)}><LuCirclePlus /></a>
                                                 </div>
                                         )}
+                                            </div>
                                         </div>
                                     </div>
                                     
