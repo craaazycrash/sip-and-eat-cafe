@@ -1013,12 +1013,12 @@ export const Product = ({cart,setCart}) => {
             </ul>
             </div>
 
-        <div className="pro d-flex align-items-center justify-content-center mt-5   ">
+        <div className="container d-flex align-items-center justify-content-center mt-5   ">
             <div className='row d-flex  align-items-center justify-content-center gap-5 mt-5'>
                 {
                     productdetails.map((element,index) => 
                         <div key={index} className='col-lg-3 mb-3'>
-                            <div className="card">
+                            <div className="card ">
                                 <div className="card-body d-flex flex-column align-items-center justify-content-center gap-3">
                                     <div className="proimage">
                                         <img src={element.image} className="card-img-top" alt="..."></img>

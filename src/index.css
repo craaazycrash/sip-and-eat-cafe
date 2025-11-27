@@ -1,6 +1,9 @@
 /* *{
   font-family: "Poppins", sans-serif;
 } */
+body{
+  background-color: #FFF0E8;
+}
  
 .category{
   background-color: #221101;
@@ -206,6 +209,11 @@
   flex-direction: column;
   gap: 10px;
   max-width: 450px;
+  font-family: "Poppins", sans-serif;
+}
+
+.left h3{
+  font-weight: 800;
 }
 
 .coverd h1{
@@ -219,17 +227,15 @@
 .containers{
   background-color: #FFF0E8;
 }
-.pro{
-  background-color: #FFF0E8;
-  padding-left: 8rem;
-}
 
 .card{
     background-color: #FFFFFF;
     /* background-color: #F5E6D3; */
     border-color: #F2E1DD;
-    width: 22vw;
-    height: 55vh;
+    width: 23vw;
+    height: 56vh;
+    border-radius: 1.5rem;
+    border: 0.2rem solid #C26A56;
 }
 .cart-card{
     width: 40vw;
@@ -240,6 +246,9 @@
   background-color: #1C3553;
 }
 
+.cartimage{
+  padding-right: 2rem;
+}
 .custom-gaps{
     gap: 6rem;
 }
@@ -252,13 +261,65 @@
     gap: 25rem;
 }
 
-.total{
+/* .total{
+    position: fixed;
+    top: 4rem;
+    right: 2rem;
+    margin-top: 2rem;
+} */
+
+.bill {
   position: fixed;
-  top: 100px;
-  right: 20px;
+  top: 4rem;
+  right: 1rem;
+  width: 20rem;            /* reduced width */
+  background: #fff;
+  border: 1px dashed #333;
+  border-radius: 6px;
+  box-shadow: 0px 0px 8px #d8d8d8;
+  font-family: 'Courier New', monospace;
+  padding: 1rem;           /* smaller padding */
 }
 
-.priceandbutton button{
+.bill h4 {
+  font-size: 1.1rem;       /* reduced title size */
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.bill h5 {
+  font-size: 0.95rem;      /* smaller headings */
+  margin-bottom: 0.4rem;
+}
+
+.bill p,
+.bill span {
+  font-size: 0.85rem;      /* smaller text */
+  margin-bottom: 0.2rem;
+}
+
+.bill hr {
+  border-style: dashed;
+  margin: 0.4rem 0;        /* less space */
+}
+
+.bill .fs-5 {
+  font-size: 1rem !important; /* keep grand total readable */
+}
+
+.bill button {
+  font-size: 0.9rem;
+  padding: 0.45rem 0;
+  margin-top: 0.8rem;
+}
+
+.bill .small {
+  font-size: 0.75rem;
+  margin-top: 0.6rem;
+}
+
+
+.btn{
     background-color: #D97A66;
     color: white;
     font-family: "Poppins", sans-serif,;
@@ -275,13 +336,12 @@
 
 }
 .pands a{
-  /* margin-left: 2.4rem; */
   font-size: 1.2rem;
 }
 
 .pands span{
   /* margin: 0rem 0.5rem 0rem 0.5rem; */
-  font-size: 1.5rem;
+  font-size: 1.2rem;
 }
 
 .logoname img{
@@ -290,7 +350,8 @@
 }
 
 .line{
-  border-bottom: solid white 1px;
+  border-bottom: solid white 0.1rem;
+  width: 100%;
 }
 
 .footer{
@@ -303,6 +364,10 @@
 
 .footer .font{
   color: yellow;
+}
+
+.footertop{
+  gap: 15rem;
 }
 
 .medias{
@@ -341,5 +406,6 @@
   margin: 5rem 0rem 0rem 1rem;
 }
 
-
-
+.secondline{
+  gap: 6rem;
+}

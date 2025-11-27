@@ -28,11 +28,11 @@ export const Navbar = ({ count }) => {
         <div className="container-fluid d-flex align-items-center justify-content-between">
 
           {/* LEFT - Logo */}
-          <div className="d-flex align-item-center justify-content-center">
+          <div className="d-flex align-items-center justify-content-center">
             <Link to="/" className="navbar-brand ms-2">
-              <GiCoffeeCup />
+              <GiCoffeeCup size={30}/>
             </Link>
-            <Link to="/" className="navbar-brand ms-2">
+            <Link to="/" className="navbar-brand">
               Sip & Bite
             </Link>
           </div>

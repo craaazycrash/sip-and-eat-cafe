@@ -132,7 +132,7 @@ export const Cart = ({cart,setCart,count}) => {
                                         <p className="card-text">₹ {element.price} * {element.count} = <strong>₹ {element.price*element.count}</strong></p>
 
                                         <div className="priceandbtn d-flex gap-3">
-                                            <button className='btn btn-warning' onClick={()=>removeproduct(element)}>Delete</button>
+                                            <button className='btn' onClick={()=>removeproduct(element)}>Delete</button>
                                             <div className="d-flex align-items-center gap-2">
                                                 <LuCircleMinus onClick={() => sub(index)} style={{ cursor: "pointer" }} />
                                                 <span>{element.count}</span>
@@ -148,12 +148,56 @@ export const Cart = ({cart,setCart,count}) => {
                     )
                 }
         </div>
-        <div className="total card d-flex flex-column align-items-center justify-content-center fixed gap-3">
-            <h4 className="border-bottom border-4 border-primary pb-1 mb-5">Order Summary</h4>
-            <h5>Total Items: {count}</h5>
-            <h5>Total Price: ₹ {price}.00</h5>
-            <button className='btn btn-warning'>Place Order</button>   
+        <div className="bill p-4 mt-4">
+            <h4 className="text-center border-bottom border-2 pb-2 mb-4">
+                🧾 Sip & Bite - Official Bill
+            </h4>
+
+            <div className="w-100 d-flex justify-content-between">
+                <p><strong>Date:</strong> {new Date().toLocaleDateString()}</p>
+                <p><strong>Time:</strong> {new Date().toLocaleTimeString()}</p>
+            </div>
+
+            <p><strong>Order No:</strong> #{Math.floor(Math.random() * 90000) + 10000}</p>
+            <hr />
+
+            <h5 className="text-center mb-3">Order Summary</h5>
+
+            <div className="w-100 d-flex justify-content-between">
+                <span>Total Items</span>
+                <span><strong>{count}</strong></span>
+            </div>
+
+            <div className="w-100 d-flex justify-content-between">
+                <span>Subtotal</span>
+                <span><strong>₹ {price}.00</strong></span>
+            </div>
+
+            <div className="w-100 d-flex justify-content-between">
+                <span>GST (5%)</span>
+                <span><strong>₹ {(price * 0.05).toFixed(2)}</strong></span>
+            </div>
+
+            <div className="w-100 d-flex justify-content-between">
+                <span>Service Charge (2%)</span>
+                <span><strong>₹ {(price * 0.02).toFixed(2)}</strong></span>
+            </div>
+
+            <hr />
+
+            <div className="w-100 d-flex justify-content-between fs-5">
+                <strong>Grand Total</strong>
+                <strong>₹ {(price + price * 0.07).toFixed(2)}</strong>
+            </div>
+
+            <button className="btn w-100 mt-4">Place Order</button>
+
+            <p className="text-center mt-4 small text-muted">
+                Thank you for dining with us! 🍽️  
+                <br/>Visit Again ❤️
+            </p>
         </div>
+        {/* <div className="total card d-flex flex-column align-items-center justify-content-center fixed gap-3"> <h4 className="border-bottom border-4 border-primary pb-1 mb-5">Order Summary</h4> <h5>Total Items: {count}</h5> <h5>Total Price: ₹ {price}.00</h5> <button className='btn btn-warning'>Place Order</button> </div> */}
     </div>
     
   )
