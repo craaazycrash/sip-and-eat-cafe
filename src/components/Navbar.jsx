@@ -2,8 +2,28 @@ import React, { useEffect, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { HiOutlineShoppingCart } from "react-icons/hi";
 import { GiCoffeeCup } from "react-icons/gi";
+import { useNavigate } from "react-router-dom";
 
 export const Navbar = ({ count }) => {
+  const navigate = useNavigate();
+
+const scrollToSection = (id) => {
+  if (location.pathname !== "/home") {
+    navigate("/home");
+    setTimeout(() => {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    }, 100);
+  } else {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  }
+};
+
   const [navbarBg, setNavbarBg] = useState(false);
   const location = useLocation();
 
@@ -45,9 +65,25 @@ export const Navbar = ({ count }) => {
           {/* CENTER MENU + RIGHT CART */}
           <div className="collapse navbar-collapse" id="navbarNav">
             <ul className="navbar-nav mx-auto gap-4">
-              <li className="nav-item"><Link to="/about" className="nav-link">About</Link></li>
+              <li className="nav-item">
+                <h2 
+                    className="nav-link"
+                    onClick={() => scrollToSection("about")}
+                  >
+                    About
+                  </h2>
+              </li>
+              {/* <li className="nav-item"><Link to="/about" className="nav-link">About</Link></li> */}
               <li className="nav-item"><Link to="/product" className="nav-link">Shop</Link></li>
-              <li className="nav-item"><Link to="/contact" className="nav-link">Contact</Link></li>
+              <li className="nav-item">
+                <h2 
+                    className="nav-link"
+                    onClick={() => scrollToSection("contact")}
+                  >
+                    Contact
+                  </h2>
+              </li>
+              {/* <li className="nav-item"><Link to="/contact" className="nav-link">Contact</Link></li> */}
             </ul>
 
             {/* RIGHT - Cart */}

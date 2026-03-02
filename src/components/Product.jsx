@@ -24,7 +24,7 @@ export const Product = ({cart,setCart}) => {
         },
         {
             id:3,
-            image: 'https://pngmax.com/_next/image?url=https%3A%2F%2Fpng-max.s3.ap-south-1.amazonaws.com%2Flow%2Fdfdaed2e-44b7-4997-a863-86a249b87723.png&w=1200&q=75',
+            image: 'https://static.vecteezy.com/system/resources/thumbnails/060/283/970/small_2x/tasty-indian-masala-tea-free-png.png',
             product:'Masala Tea',
             category:'Tea varieties',
             count : 0,
@@ -32,7 +32,7 @@ export const Product = ({cart,setCart}) => {
         },
         {
             id:4,
-            image: 'https://pngmax.com/_next/image?url=https%3A%2F%2Fpng-max.s3.ap-south-1.amazonaws.com%2Flow%2F0166eb0a-45b5-400d-9354-7edb40d0dfbc.png&w=1200&q=75',
+            image: 'https://wallpapers.com/images/hd/lemon-tea-ingredient-png-dih-9mde050o5ox916iv.png',
             product:'Lemon Tea',
             category:'Tea varieties',
             count : 0,

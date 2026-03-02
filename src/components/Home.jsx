@@ -71,8 +71,12 @@ export const Home = () => {
                   </div>
       </div>
 
-      <About></About>
-      <Contact></Contact>
+      <div id="about">
+        <About />
+      </div>
+      <div id="contact">
+        <Contact />
+      </div>
     </div>
   )
 }

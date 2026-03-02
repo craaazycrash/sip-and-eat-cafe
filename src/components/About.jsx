@@ -1,12 +1,10 @@
 import React from 'react'
 import GradientText from '../animations/Gradienttext'
 
-
 export const About = () => {
   return (
     <div>
         <div className='cover'>
-
         </div>
         <div className="content">
           <GradientText

@@ -116,7 +116,6 @@ export const Cart = ({cart,setCart,count}) => {
     
   return (
     <div className='container mt-5  d-flex'>
-        
         <div className='row d-flex flex-column align-items-center'>
                 {
                     cart.map((element,index) => 
