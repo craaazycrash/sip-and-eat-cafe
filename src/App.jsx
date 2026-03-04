@@ -85,11 +85,9 @@ function App() {
     <BrowserRouter>
       <Routes>
 
-        {/* ROUTES WITHOUT NAVBAR */}
         <Route path='/' element={<Signup />} />
         <Route path='/login' element={<Login />} />
 
-        {/* ROUTES WITH NAVBAR (LAYOUT ROUTE) */}
         <Route element={<Navbar count={count} />}>
 
           <Route path='/home' element={<Home />} />

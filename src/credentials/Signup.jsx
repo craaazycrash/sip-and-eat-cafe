@@ -28,17 +28,14 @@ export const Signup = () => {
       
       <div className="card shadow-lg border-0" style={{width:"380px", borderRadius:"15px"}}>
         
-        {/* Header */}
         <div className="card-header text-center bg-danger text-white">
           <h3 className="mb-0">Welcome to Sip & bite!</h3>
         </div>
 
-        {/* Body */}
         <div className="card-body p-4">
           
           <form onSubmit={signupcreate}>
             
-            {/* Email */}
             <div className="mb-3">
               <label className="form-label">Email</label>
               <input
@@ -50,7 +47,6 @@ export const Signup = () => {
               />
             </div>
 
-            {/* Password */}
             <div className="mb-3">
               <label className="form-label">Password</label>
               <input
@@ -62,7 +58,6 @@ export const Signup = () => {
               />
             </div>
 
-            {/* Button */}
             <button className="btn btn-danger w-100">
               Signup
             </button>
@@ -71,7 +66,6 @@ export const Signup = () => {
 
         </div>
 
-        {/* Footer */}
         <div className="card-footer text-center small text-muted">
           Relax sip and bite!!!
         </div>
